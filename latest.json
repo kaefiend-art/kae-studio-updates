@@ -1,14 +1,14 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "date": "2026-12-31",
   "notes": [
-    "New: Molly Style, with warps, zooms and flashes on every clip",
-    "Auto edit has a brand new look",
-    "A new Home to start from",
-    "PFP Maker: cuts you out and makes your profile picture",
-    "Cover Maker: templates, new fonts, and text that stays off your face"
+    "A loading screen, and sharper gold waves",
+    "Names under the icons when the panel is narrow",
+    "Time in KAE Studio: see how long you've been creating",
+    "A new look for the \"made with KAE Studio\" tag",
+    "Small fixes in narrow panels"
   ],
-  "url": "https://github.com/kaefiend-art/kae-studio-updates/releases/download/v1.0.0/KAE-Studio-1.0.0-update.zip",
-  "size": 344404451,
-  "sha256": "6fc828f3f04b158517609a90160d9927f573811db900e58ed2eab4a845606f5c"
+  "url": "https://github.com/kaefiend-art/kae-studio-updates/releases/download/v1.0.1/KAE-Studio-1.0.1-update.zip",
+  "size": 344423478,
+  "sha256": "85def9dd7dff712b84b92d5e843ae9b8ba5c1b5f0d668d8b215644807ba7d378"
 }
