@@ -1,12 +1,10 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "date": "2026-12-31",
   "notes": [
-    "Works with every Twixtor version",
-    "No Twixtor? Your edit is still made",
-    "A new look for the update pop-up"
+    "New updates show up within minutes"
   ],
-  "url": "https://github.com/kaefiend-art/kae-studio-updates/releases/download/v1.0.2/KAE-Studio-1.0.2-update.zip",
-  "size": 344424670,
-  "sha256": "e05fcd2ddfdf8fddda42fe40b14a7b392df13858f663c003809d1beec35ecc8f"
+  "url": "https://github.com/kaefiend-art/kae-studio-updates/releases/download/v1.0.3/KAE-Studio-1.0.3-update.zip",
+  "size": 344424758,
+  "sha256": "2ade6251a7389fa1666b5305ac26c1ee8515f5806ea4ddfbcb2bf196b938f449"
 }
