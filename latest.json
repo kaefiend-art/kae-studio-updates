@@ -1,14 +1,14 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "date": "2027-01-02",
   "notes": [
-    "Auto beat marker: beat-mark your own songs (in Tools)",
-    "Add your own overlays, scenepacks, songs and SFX (\"My own\")",
-    "Face tracker now also adds motion blur, frame blending and pre-comps",
-    "Trial timer in the sidebar",
-    "Clearer time box"
+    "Every cut lands exactly on its marker, at every frame rate",
+    "Nothing plays after OUTRO, and no black or empty last frames",
+    "Face tracker no longer follows a wall or a sign instead of the face",
+    "Zooms keep their curve on long clips, and blur lasts as long at every frame rate",
+    "Clips are muted in your edit (new Intro sound switch); Discord status is always on"
   ],
-  "url": "https://github.com/kaefiend-art/kae-studio-updates/releases/download/v1.0.5/KAE-Studio-1.0.5-update.zip",
-  "size": 348381718,
-  "sha256": "788ff7b619bf9402324bfe6f0c17fa5d496470d873f08e610092960e1eaeecf4"
+  "url": "https://github.com/kaefiend-art/kae-studio-updates/releases/download/v1.0.6/KAE-Studio-1.0.6-update.zip",
+  "size": 348384204,
+  "sha256": "01b2e9c3720b6f6c120e65aaa642dd5cba88343820d6575bc3e46a05480eec57"
 }
