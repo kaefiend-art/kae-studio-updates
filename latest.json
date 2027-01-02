@@ -1,14 +1,11 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "date": "2027-01-02",
   "notes": [
-    "Every cut lands exactly on its marker, at every frame rate",
-    "Nothing plays after OUTRO, and no black or empty last frames",
-    "Face tracker no longer follows a wall or a sign instead of the face",
-    "Zooms keep their curve on long clips, and blur lasts as long at every frame rate",
-    "Clips are muted in your edit (new Intro sound switch); Discord status is always on"
+    "Your licence key is protected better",
+    "After this update your key is checked online once, by itself"
   ],
-  "url": "https://github.com/kaefiend-art/kae-studio-updates/releases/download/v1.0.6/KAE-Studio-1.0.6-update.zip",
-  "size": 348384204,
-  "sha256": "01b2e9c3720b6f6c120e65aaa642dd5cba88343820d6575bc3e46a05480eec57"
+  "url": "https://github.com/kaefiend-art/kae-studio-updates/releases/download/v1.0.7/KAE-Studio-1.0.7-update.zip",
+  "size": 348384341,
+  "sha256": "1030db950ee1527481a676de0616d7375518b65b72e5cfd6897635613b0dbe7d"
 }
