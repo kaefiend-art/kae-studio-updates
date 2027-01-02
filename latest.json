@@ -1,13 +1,14 @@
 {
-  "version": "1.0.4",
-  "date": "2027-01-01",
+  "version": "1.0.5",
+  "date": "2027-01-02",
   "notes": [
-    "Idents and presets now work in After Effects 2022–2026 (tell us in Discord if something looks off)",
-    "Face tracker uses less memory and stops with a clear message if After Effects can't keep up",
-    "New tag timing on your edits",
-    "Join the KAE Studio Discord for help and news"
+    "Auto beat marker: beat-mark your own songs (in Tools)",
+    "Add your own overlays, scenepacks, songs and SFX (\"My own\")",
+    "Face tracker now also adds motion blur, frame blending and pre-comps",
+    "Trial timer in the sidebar",
+    "Clearer time box"
   ],
-  "url": "https://github.com/kaefiend-art/kae-studio-updates/releases/download/v1.0.4/KAE-Studio-1.0.4-update.zip",
-  "size": 348364762,
-  "sha256": "f9d0478590a81d1f9514d7d303c969fb98032873057c55eebdc1bf708119c999"
+  "url": "https://github.com/kaefiend-art/kae-studio-updates/releases/download/v1.0.5/KAE-Studio-1.0.5-update.zip",
+  "size": 348381718,
+  "sha256": "788ff7b619bf9402324bfe6f0c17fa5d496470d873f08e610092960e1eaeecf4"
 }
